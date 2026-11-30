@@ -1,0 +1,5 @@
+[
+  { "id": "fixed-12", "name": "Fixed 12 Month", "unitRatePence": 24.5, "standingChargePence": 53.1, "isGreen": false },
+  { "id": "green-flex", "name": "Green Flex", "unitRatePence": 26, "standingChargePence": 49.9, "isGreen": true },
+  { "id": "ev-night", "name": "EV Night Saver", "unitRatePence": 9.75, "standingChargePence": 55, "isGreen": true }
+]
